@@ -13,7 +13,12 @@ const DashboardLayout = () => {
     ]
 
   return (
-    <Tabs>
+    <Tabs 
+     screenOptions={{ 
+        tabBarActiveTintColor: 'black' 
+    
+        }}
+    >
        {tabs.map(({name,label,icon})=> (
         <Tabs.Screen
           key={name}
